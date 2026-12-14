@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">كهرباء السيارات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_wiring">الأسلاك</string>
+    <string name="nav_sensors">الحساسات</string>
+    <string name="nav_faults">الأعطال</string>
+    <string name="search_placeholder">ابحث عن حساس، سلك، أو كود عطل (مثل P0335)...</string>
+    <string name="bookmarks_title">المحفوظات السريعة</string>
+    <string name="calculator_title">حاسبة الأسلاك والفيوز</string>
+</resources>

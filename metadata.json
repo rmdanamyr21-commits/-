@@ -1,0 +1,6 @@
+{
+  "name": "كهرباء السيارات",
+  "description": "مرجع شامل لكهرباء السيارات، ألوان الأسلاك والضفيرة، توصيلات الحساسات، وأكواد الأعطال OBD-II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
